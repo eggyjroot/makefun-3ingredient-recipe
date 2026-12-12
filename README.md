@@ -7,11 +7,11 @@
 One-line recipe for the make.fun bounty "The 3-Ingredient Home
 Recipe That Tastes Expensive".
 
-## The line (R2)
+## The line (final)
 
-> 300g frozen peas, 50g butter, 30g parmesan: brown butter 2 min,
-> peas 3 min bright; blitz half to silk, fold rest whole, snow
-> parmesan — $28 velouté tonight.
+> 400g cream cheese, 3 eggs, 80g sugar: whisk silky, bake 220°C
+> 25 min till top burns mahogany, centre molten; spoon warm
+> tonight — $28 Basque cheesecake.
 
 ## How it was built
 
@@ -33,13 +33,18 @@ and the cook jury.
 ## Run it
 
 ```sh
-python3 main.py   # writes /output/entry.txt (deterministic, 156 chars)
+python3 main.py   # writes /output/entry.txt (deterministic, 152 chars)
 ```
 
 The program writes the entry exactly, with no trailing newline:
-raw output is 156 characters, inside the 1–160 character gate.
+raw output is 152 characters, inside the 1–160 character gate.
 
 ---
 
 Built for the make.fun bounty "The 3-Ingredient Home Recipe That
 Tastes Expensive" ($2, 3 paid places). MIT licensed.
+
+Final remedial: the round-2 pea veloute placed #57. The Basque
+cheesecake candidate beat it in the post-R2 duel verification with
+both the AI jury and the cook jury (+1.0/+1.0): dessert desire and
+fine-dining signal, exactly three ingredients, no hidden crust.
