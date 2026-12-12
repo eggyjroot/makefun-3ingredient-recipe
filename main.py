@@ -6,7 +6,9 @@ so the raw harness output length equals the entry length.
 Mechanism: brown butter (milk solids toasted nutty) plus peas blitzed
 half to a silk puree and half left whole gives two textures from one
 ingredient; parmesan snowed over the top seasons and reads fine dining.
-Three cheap ingredients, five minutes, no fourth ingredient hidden."""
+Three cheap ingredients, five minutes, no fourth ingredient hidden.
+Round 2 remedial: replaces the round-1 lemon posset (#977), whose
+three-hour chill lost to hot eat-tonight dishes."""
 import pathlib
 
 ENTRY = "300g frozen peas, 50g butter, 30g parmesan: brown butter 2 min, peas 3 min bright; blitz half to silk, fold rest whole, snow parmesan — $28 velouté tonight."
